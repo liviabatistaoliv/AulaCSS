@@ -1,0 +1,50 @@
+body
+{
+    margin: 0;
+    padding: 0;
+}
+
+h1
+{
+    background-color:hsl(326, 100%, 59%) ;
+    color:white ;
+    padding: 30px;
+    text-align: center;
+}
+
+div
+{
+    border : 1px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+
+h3
+{
+    color:hsl(326, 100%, 59%)  ;
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+
+.rosa
+{
+    color: rgb(236, 102, 158)
+}
+
+.negrito
+{
+    font-weight: bold;
+}
+
+.italico
+{
+    font-style: italic;
+}
+
+.sublinhado
+{
+    text-decoration: underline;
+}
+
+
+ 
