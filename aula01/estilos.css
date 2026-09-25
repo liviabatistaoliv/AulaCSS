@@ -46,5 +46,24 @@ h3
     text-decoration: underline;
 }
 
+.destaque
+
+{
+    font-family: 'Courier New', Courier, monospace ;
+    font-size: 20px;
+}
+
+.letracursiva
+{
+    font-family: 'Lucida Handwriting';
+}
+
+.google
+{
+    font-family:'Alkalami';
+    font-style: 20px;
+    color: rgb(255, 57, 166);
+}
+
 
  
